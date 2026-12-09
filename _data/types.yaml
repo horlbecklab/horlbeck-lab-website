@@ -26,6 +26,10 @@ undergrad:
   icon: fa-solid fa-user-graduate
   description: Undergraduate Student
 
+genetic-counselor:
+  icon: fa-solid fa-dna
+  description: Genetic Counselor
+
 programmer:
   icon: fa-solid fa-code
   description: Programmer
